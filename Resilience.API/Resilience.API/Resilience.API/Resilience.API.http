@@ -1,0 +1,6 @@
+@Resilience.API_HostAddress = http://localhost:5208
+
+GET {{Resilience.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

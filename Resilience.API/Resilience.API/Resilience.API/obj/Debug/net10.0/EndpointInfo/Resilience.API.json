@@ -1,0 +1,35 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "Resilience.API | v1",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://localhost:7183"
+    },
+    {
+      "url": "http://localhost:5208"
+    }
+  ],
+  "paths": {
+    "/fail": {
+      "get": {
+        "tags": [
+          "Resilience.API"
+        ],
+        "operationId": "GetFailByRetryAsync",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Resilience.API"
+    }
+  ]
+}

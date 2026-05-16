@@ -1,0 +1,19 @@
+[
+  {
+    "ContainingType": "Resilience.API.Endpoints.FakeEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapFakeEndpoints\u003Eb__0_0",
+    "RelativePath": "fail",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetFailByRetryAsync"
+  }
+]

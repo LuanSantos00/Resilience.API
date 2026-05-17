@@ -16,5 +16,10 @@ namespace Resilience.API.Services
         {
             return await _fakeApiClient.GetFailByRetryAsync();
         }
+
+        public async Task<string> GetFailByTimeoutAsync()
+        {
+            return await _fakeApiClient.GetFailByTimeoutAsync();
+        }
     }
 }

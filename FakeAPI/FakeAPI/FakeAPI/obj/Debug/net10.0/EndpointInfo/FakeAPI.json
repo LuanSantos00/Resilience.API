@@ -24,6 +24,18 @@
           }
         }
       }
+    },
+    "/slow": {
+      "get": {
+        "tags": [
+          "FakeAPI"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "tags": [

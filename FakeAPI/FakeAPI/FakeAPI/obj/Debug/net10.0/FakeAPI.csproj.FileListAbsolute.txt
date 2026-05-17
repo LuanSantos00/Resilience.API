@@ -66,3 +66,4 @@ C:\Users\Cliente\Desktop\Estudos\Resilience\FakeAPI\FakeAPI\FakeAPI\obj\Debug\ne
 C:\Users\Cliente\Desktop\Estudos\Resilience\FakeAPI\FakeAPI\FakeAPI\obj\Debug\net10.0\FakeAPI.pdb
 C:\Users\Cliente\Desktop\Estudos\Resilience\FakeAPI\FakeAPI\FakeAPI\obj\Debug\net10.0\FakeAPI.genruntimeconfig.cache
 C:\Users\Cliente\Desktop\Estudos\Resilience\FakeAPI\FakeAPI\FakeAPI\obj\Debug\net10.0\ref\FakeAPI.dll
+C:\Users\Cliente\Desktop\Estudos\Resilience\FakeAPI\FakeAPI\FakeAPI\obj\Debug\net10.0\FakeAPI.sourcelink.json

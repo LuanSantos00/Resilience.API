@@ -19,5 +19,14 @@ namespace Resilience.API.Clients
             var content = await response.Content.ReadAsStringAsync();
             return content;
         }
+
+        public async Task<string> GetFailByTimeoutAsync()
+        {
+            var response = await _httpClient.GetAsync("/slow");
+            response.EnsureSuccessStatusCode();
+
+            var content = await response.Content.ReadAsStringAsync();
+            return content;
+        }
     }
 }

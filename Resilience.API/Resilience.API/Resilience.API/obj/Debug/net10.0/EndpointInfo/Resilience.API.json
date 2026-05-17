@@ -25,6 +25,19 @@
           }
         }
       }
+    },
+    "/slow": {
+      "get": {
+        "tags": [
+          "Resilience.API"
+        ],
+        "operationId": "GetFailByTimeoutAsync",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "tags": [

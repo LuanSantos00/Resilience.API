@@ -45,3 +45,4 @@ C:\Users\Cliente\Desktop\Estudos\Resilience\Resilience.API\Resilience.API\Resili
 C:\Users\Cliente\Desktop\Estudos\Resilience\Resilience.API\Resilience.API\Resilience.API\obj\Debug\net10.0\Resilience.API.pdb
 C:\Users\Cliente\Desktop\Estudos\Resilience\Resilience.API\Resilience.API\Resilience.API\obj\Debug\net10.0\Resilience.API.genruntimeconfig.cache
 C:\Users\Cliente\Desktop\Estudos\Resilience\Resilience.API\Resilience.API\Resilience.API\obj\Debug\net10.0\ref\Resilience.API.dll
+C:\Users\Cliente\Desktop\Estudos\Resilience\Resilience.API\Resilience.API\Resilience.API\obj\Debug\net10.0\Resilience.API.sourcelink.json

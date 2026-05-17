@@ -12,12 +12,21 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
-
 app.MapGet("/fail", () =>
 {
     return Results.StatusCode(500);
 });
+
+app.MapGet("/slow", async () =>
+{
+    Console.WriteLine($"Endpoint chamado: {DateTime.Now}");
+
+    await Task.Delay(10000);
+
+    return Results.Ok();
+});
+
+
 
 app.Run();
 

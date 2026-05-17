@@ -10,7 +10,13 @@ namespace Resilience.API.Endpoints
             {
                 var fail = await fakeService.GetFailByRetryAsync();
                 return Results.Ok(fail);
-            }).WithName("GetFailByRetryAsync"); ;
+            }).WithName("GetFailByRetryAsync");
+
+            app.MapGet("/slow", async (IFakeService fakeService, CancellationToken ct) =>
+            {
+                var fail = await fakeService.GetFailByTimeoutAsync();
+                return Results.Ok(fail);
+            }).WithName("GetFailByTimeoutAsync"); ;
         }
     }
 }

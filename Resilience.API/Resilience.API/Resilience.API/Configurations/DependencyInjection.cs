@@ -19,8 +19,32 @@ namespace Resilience.API.Configurations
                // client.BaseAddress = new Uri(
                //configuration["Apis:WeatherApi"]!);
                 // client.DefaultRequestHeaders.UserAgent.ParseAdd("Retry.API");
-                client.Timeout = TimeSpan.FromSeconds(10);
-            }).AddStandardResilienceHandler();
+            }).AddStandardResilienceHandler(options => {
+                options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(10);
+
+                options.Retry.MaxRetryAttempts = 3;
+
+                options.Retry.Delay = TimeSpan.FromSeconds(2);
+
+                options.Retry.OnRetry = args =>
+                {
+                    Console.ForegroundColor = ConsoleColor.Yellow;
+
+                    Console.WriteLine($"""
+                [RETRY]
+                Tentativa: {args.AttemptNumber + 1}
+                Delay: {args.RetryDelay}
+                Erro: {args.Outcome.Exception?.Message}
+                """);
+
+                    Console.ResetColor();
+
+                    return default;
+                };
+
+                options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(10);
+
+            });
 
                 return services;
         }

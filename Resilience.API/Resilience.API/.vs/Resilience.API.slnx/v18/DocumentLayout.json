@@ -3,12 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{65C0A919-98AB-4DF3-A0CA-1CF7F6884D28}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{65C0A919-98AB-4DF3-A0CA-1CF7F6884D28}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{65C0A919-98AB-4DF3-A0CA-1CF7F6884D28}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\resilience.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{65C0A919-98AB-4DF3-A0CA-1CF7F6884D28}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\resilience.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\endpoints\\fakeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\endpoints\\fakeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\clients\\interfaces\\ifakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\clients\\interfaces\\ifakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\services\\interfaces\\ifakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\services\\interfaces\\ifakeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\resilience.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\resilience.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,34 +45,104 @@
           "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Resilience.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\appsettings.Development.json",
+              "RelativeToolTip": "Resilience.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-17T14:59:41.355Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Resilience.API",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Configurations\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Resilience.API\\Configurations\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Configurations\\DependencyInjection.cs",
+              "RelativeToolTip": "Resilience.API\\Configurations\\DependencyInjection.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:55:08.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FakeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\FakeApiClient.cs",
+              "RelativeDocumentMoniker": "Resilience.API\\Clients\\FakeApiClient.cs",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\FakeApiClient.cs",
+              "RelativeToolTip": "Resilience.API\\Clients\\FakeApiClient.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:36:54.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFakeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\Interfaces\\IFakeApiClient.cs",
+              "RelativeDocumentMoniker": "Resilience.API\\Clients\\Interfaces\\IFakeApiClient.cs",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\Interfaces\\IFakeApiClient.cs",
+              "RelativeToolTip": "Resilience.API\\Clients\\Interfaces\\IFakeApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:36:13.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IFakeService.cs",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Services\\Interfaces\\IFakeService.cs",
+              "RelativeDocumentMoniker": "Resilience.API\\Services\\Interfaces\\IFakeService.cs",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Services\\Interfaces\\IFakeService.cs",
+              "RelativeToolTip": "Resilience.API\\Services\\Interfaces\\IFakeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:35:23.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FakeEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Endpoints\\FakeEndpoints.cs",
+              "RelativeDocumentMoniker": "Resilience.API\\Endpoints\\FakeEndpoints.cs",
+              "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Endpoints\\FakeEndpoints.cs",
+              "RelativeToolTip": "Resilience.API\\Endpoints\\FakeEndpoints.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T21:34:55.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resilience.API.csproj",
               "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Resilience.API.csproj",
               "RelativeDocumentMoniker": "Resilience.API\\Resilience.API.csproj",
               "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Resilience.API.csproj",
               "RelativeToolTip": "Resilience.API\\Resilience.API.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-16T21:18:58.65Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-16T21:18:58.65Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Program.cs",
               "RelativeDocumentMoniker": "Resilience.API\\Program.cs",
               "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Program.cs",
               "RelativeToolTip": "Resilience.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T21:10:20.148Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-16T21:10:20.148Z"
             }
           ]
         }

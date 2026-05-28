@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\configurations\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|solutionrelative:resilience.api\\clients\\fakeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E0E57C09-8BF1-6EEA-7476-F632F0F07B80}|Resilience.API\\Resilience.API.csproj|c:\\users\\cliente\\desktop\\estudos\\resilience\\resilience.api\\resilience.api\\resilience.api\\endpoints\\fakeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -54,34 +54,32 @@
               "RelativeToolTip": "Resilience.API\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-17T14:59:41.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T14:59:41.355Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Configurations\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "Resilience.API\\Configurations\\DependencyInjection.cs",
               "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Configurations\\DependencyInjection.cs",
               "RelativeToolTip": "Resilience.API\\Configurations\\DependencyInjection.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBgAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwB4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-17T14:55:08.897Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "FakeApiClient.cs",
               "DocumentMoniker": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\FakeApiClient.cs",
               "RelativeDocumentMoniker": "Resilience.API\\Clients\\FakeApiClient.cs",
               "ToolTip": "C:\\Users\\Cliente\\Desktop\\Estudos\\Resilience\\Resilience.API\\Resilience.API\\Resilience.API\\Clients\\FakeApiClient.cs",
               "RelativeToolTip": "Resilience.API\\Clients\\FakeApiClient.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBgAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwA8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T21:36:54.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-16T21:36:54.598Z"
             },
             {
               "$type": "Document",
@@ -117,8 +115,7 @@
               "RelativeToolTip": "Resilience.API\\Endpoints\\FakeEndpoints.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T21:34:55.437Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-16T21:34:55.437Z"
             },
             {
               "$type": "Document",

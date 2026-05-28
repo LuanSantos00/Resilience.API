@@ -1,4 +1,5 @@
-﻿using Resilience.API.Clients;
+﻿using Polly;
+using Resilience.API.Clients;
 using Resilience.API.Clients.Interfaces;
 using Resilience.API.Services;
 using Resilience.API.Services.Interfaces;
@@ -10,43 +11,49 @@ namespace Resilience.API.Configurations
         public static IServiceCollection AddApplicationServices(
             this IServiceCollection services,
             IConfiguration configuration)
-        {   
+        {
             services.AddScoped<IFakeService, FakeService>();
 
             services.AddHttpClient<IFakeApiClient, FakeApiClient>(client =>
             {
                 client.BaseAddress = new Uri("http://localhost:5001");
-               // client.BaseAddress = new Uri(
-               //configuration["Apis:WeatherApi"]!);
+                // client.BaseAddress = new Uri(
+                //configuration["Apis:WeatherApi"]!);
                 // client.DefaultRequestHeaders.UserAgent.ParseAdd("Retry.API");
-            }).AddStandardResilienceHandler(options => {
+            }).AddStandardResilienceHandler(options =>
+            {
+
+                //aumenta tempo total para 1 minuto, ou seja, se o serviço demorar mais do que isso, ele cancela a operação
+                options.TotalRequestTimeout.Timeout = TimeSpan.FromMinutes(1);
+
                 options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(10);
 
-                options.Retry.MaxRetryAttempts = 3;
+                options.Retry.MaxRetryAttempts = 10;
 
                 options.Retry.Delay = TimeSpan.FromSeconds(2);
+
+                options.Retry.BackoffType =
+                    DelayBackoffType.Exponential;
 
                 options.Retry.OnRetry = args =>
                 {
                     Console.ForegroundColor = ConsoleColor.Yellow;
 
                     Console.WriteLine($"""
-                [RETRY]
-                Tentativa: {args.AttemptNumber + 1}
-                Delay: {args.RetryDelay}
-                Erro: {args.Outcome.Exception?.Message}
-                """);
+                    [RETRY]
+                    Tentativa: {args.AttemptNumber + 1}
+                    Delay: {args.RetryDelay}
+                    Erro: {args.Outcome.Exception?.Message}
+                    """);
 
                     Console.ResetColor();
 
                     return default;
                 };
 
-                options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(10);
-
             });
 
-                return services;
+            return services;
         }
     }
 }

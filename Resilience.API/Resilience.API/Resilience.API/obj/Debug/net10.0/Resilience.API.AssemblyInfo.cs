@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Resilience.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd23a0a441cf5c41d9be9a2afe5a5c2f0e5336f2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+459b0a5d01f338e7937df130390750ce2dba465d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Resilience.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Resilience.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

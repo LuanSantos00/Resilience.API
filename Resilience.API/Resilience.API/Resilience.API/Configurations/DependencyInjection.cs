@@ -23,15 +23,19 @@ namespace Resilience.API.Configurations
             }).AddStandardResilienceHandler(options =>
             {
 
-                //aumenta tempo total para 1 minuto, ou seja, se o serviço demorar mais do que isso, ele cancela a operação
+                //Aumenta tempo total para 1 minuto, ou seja, se o serviço demorar mais do que isso, ele cancela a operação
                 options.TotalRequestTimeout.Timeout = TimeSpan.FromMinutes(1);
 
+                //Tempo de cada tentativa
                 options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(10);
 
+                //Configuração de Retry (tentativas)
                 options.Retry.MaxRetryAttempts = 10;
 
+                //Espera 2s antes de tetar novamente
                 options.Retry.Delay = TimeSpan.FromSeconds(2);
 
+                //Aumenta o tempo a cada falha (2s, 4s, 8s, etc)
                 options.Retry.BackoffType =
                     DelayBackoffType.Exponential;
 
